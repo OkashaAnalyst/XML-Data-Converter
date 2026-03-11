@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<store>
+
+  <product>
+    <name>Laptop</name>
+    <category>Electronics</category>
+    <price>15000</price>
+    <quantity>5</quantity>
+  </product>
+
+  <product>
+    <name>Phone</name>
+    <category>Electronics</category>
+    <price>8000</price>
+    <quantity>10</quantity>
+  </product>
+
+  <product>
+    <name>Headphones</name>
+    <category>Accessories</category>
+    <price>500</price>
+    <quantity>20</quantity>
+  </product>
+
+</store>
